@@ -32,3 +32,20 @@ SHA512: 1df028cdc08384e343cb1f6e3a73924aa12d81a963ae1b9cf7a662e1ec0e96f71892bee3
 Homepage: https://github.com/BeaverMail/beavermaild
 Description: Mail server for hosting panels: SMTP, submission, IMAP and an HTTP API.
 
+Package: beavermail
+Architecture: amd64
+Version: 0.5.0
+Priority: optional
+Section: mail
+Maintainer: BeaverMail Packages <packages@beavermail.dev>
+Installed-Size: 25757
+Depends: adduser
+Filename: pool/main/b/beavermail/beavermail_0.5.0_amd64.deb
+Size: 11111306
+MD5sum: 7cdc729c38f4c4bf31a53eac711663cb
+SHA1: cbcf560eb5cb8a4058b9a0b9bf4c8dd10f78fbb7
+SHA256: 1a2bae583fe35e2d1bee41e44f30b40c8111b050964dc9ef5a6f9d74a87b6daf
+SHA512: 98a56a8b1455315c9203b6dc78eafc7710fb95a6651635dba364dd338add908d4f508afed02c1ff390565051839b195026aeb105da2930d306998e5e58dda927
+Homepage: https://github.com/BeaverMail/beavermaild
+Description: Mail server for hosting panels: SMTP, submission, IMAP and an HTTP API.
+
